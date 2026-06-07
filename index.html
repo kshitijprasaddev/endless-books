@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Endless-Books Cafe &amp; Fruhstuck - Ingolstadt</title>
+  <meta name="description" content="Endless-Books ist das gemutlichste Cafe und Fruhstuck in Ingolstadt. Ein Ort wo guter Kaffee, selbstgemachtes Fruhstuck und die Liebe zu Buchern aufeinandertreffen. Besuche uns in der Schrannenstrasse 20." />
+  <meta name="keywords" content="Cafe Ingolstadt, Fruhstuck Ingolstadt, Buchhandlung Cafe, Endless-Books, Schrannenstrase, Kaffee Ingolstadt" />
+  <meta property="og:title" content="Endless-Books Cafe und Fruhstuck - Ingolstadt" />
+  <meta property="og:description" content="Wo jede Seite schmeckt und jeder Schluck eine Geschichte erzahlt." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Lato:wght@300;400;700&family=Dancing+Script:wght@600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <img src="images/avatar.jpg" alt="Endless-Books Logo" class="nav-logo-img" />
+        <span class="logo-text">Endless<span class="logo-accent">-Books</span></span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menu offnen">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#konzept" class="nav-link">Unser Konzept</a></li>
+        <li><a href="#menu" class="nav-link">Speisekarte</a></li>
+        <li><a href="#galerie" class="nav-link">Galerie</a></li>
+        <li><a href="#buecher" class="nav-link">Bucher &amp; Events</a></li>
+        <li><a href="#kontakt" class="nav-link">Anfahrt</a></li>
+        <li><a href="#reservierung" class="nav-cta-btn" id="nav-reserve-btn">Tisch reservieren</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="hero" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-particles" id="hero-particles"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/></svg>
+        <span>Ingolstadts gemutlichstes Cafe</span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+      </div>
+      <h1 class="hero-headline">
+        Wo jede Seite<br />
+        <em>schmeckt.</em>
+      </h1>
+      <p class="hero-subheadline">
+        Gonne dir ein selbstgemachtes Fruhstuck, einen perfekten Kaffee<br class="br-desktop" />
+        und lass dich von tausend Geschichten umhullen.
+      </p>
+      <div class="hero-actions">
+        <a href="#reservierung" class="btn btn-primary" id="hero-reserve-btn">
+          <span>Tisch reservieren</span>
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+        </a>
+        <a href="#menu" class="btn btn-secondary" id="hero-menu-btn">
+          <span>Speisekarte entdecken</span>
+        </a>
+      </div>
+      <div class="hero-details">
+        <div class="hero-detail-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <span>Mo bis Fr 8 bis 18 Uhr · Sa bis So 9 bis 17 Uhr</span>
+        </div>
+        <div class="hero-detail-divider">·</div>
+        <div class="hero-detail-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Schrannenstrasse 20, Ingolstadt</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>Entdecken</span>
+      <div class="scroll-arrow">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS BAR -->
+  <section class="stats-bar">
+    <div class="stats-container">
+      <div class="stat-item">
+        <span class="stat-number" data-count="1200">0</span>
+        <span class="stat-plus">+</span>
+        <span class="stat-label">Bucher im Sortiment</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number" data-count="30">0</span>
+        <span class="stat-plus">+</span>
+        <span class="stat-label">Fruhstucks&shy;variationen</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number" data-count="12">0</span>
+        <span class="stat-label">Kaffeespezialitaten</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number" data-count="5">0</span>
+        <span class="stat-label">Sterne Google-Bewertung</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONZEPT / ABOUT SECTION -->
+  <section id="konzept" class="konzept-section">
+    <div class="container">
+      <div class="konzept-grid">
+        <div class="konzept-visual">
+          <div class="konzept-img-wrapper">
+            <img src="images/endless-books-cafe.jpg" alt="Das wunderschone Interieur von Endless-Books Ingolstadt mit bunten Bucherregalen" class="konzept-img" loading="lazy" />
+            <div class="konzept-img-badge">
+              <span class="badge-script">seit 2019</span>
+            </div>
+          </div>
+          <div class="konzept-quote-card">
+            <span class="quote-mark">"</span>
+            <p>Ein gutes Buch beginnt man, ein gutes Cafe verlasst man nie wirklich."</p>
+          </div>
+        </div>
+        <div class="konzept-text">
+          <span class="section-eyebrow">Unser Konzept</span>
+          <h2 class="section-title">Wo Bucher und<br /><em>Genuss</em> sich treffen</h2>
+          <div class="section-divider"></div>
+          <p class="konzept-lead">
+            Stell dir vor: Du haltst eine frisch gebruhte Tasse Cafe Creme in den Handen, der Duft von frischem Sauerteigbrot liegt in der Luft, und ringsum schweigen tausend Bucher und warten darauf, entdeckt zu werden.
+          </p>
+          <p class="konzept-body">
+            Genau das ist <strong>Endless-Books</strong>. Wir glauben, dass das beste Fruhstuck ein Buch braucht und das beste Buch einen guten Kaffee. Deshalb haben wir beides unter einem Dach vereint: eine sorgfaltig kuratierte unabhangige Buchhandlung und ein herzliches Fruhstuckscafe, in dem sich alles um Entschleunigung, Neugier und echte Begegnung dreht.
+          </p>
+          <p class="konzept-body">
+            Ob du in Ruhe deinen Lieblingsroman zu Ende liest, spontan in ein neues Abenteuer eintauchst oder einfach den Morgen mit einem uppigen Fruhstucksteller geniessen mochtest, bei uns hast du immer die Zeit, die du brauchst.
+          </p>
+          <div class="konzept-features">
+            <div class="konzept-feature">
+              <span class="feature-icon-svg">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+              </span>
+              <div>
+                <strong>Kuratierte Buchhandlung</strong>
+                <p>Handverlesene Empfehlungen, Raritaten und Neuerscheinungen</p>
+              </div>
+            </div>
+            <div class="konzept-feature">
+              <span class="feature-icon-svg">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" x2="6" y1="2" y2="4"/><line x1="10" x2="10" y1="2" y2="4"/><line x1="14" x2="14" y1="2" y2="4"/></svg>
+              </span>
+              <div>
+                <strong>Hausgemachtes Fruhstuck</strong>
+                <p>Taglich frisch zubereitet, von herzhaft bis sus</p>
+              </div>
+            </div>
+            <div class="konzept-feature">
+              <span class="feature-icon-svg">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 0 1 10 10"/><path d="M12 2v4"/><path d="M2 12h4"/><circle cx="12" cy="12" r="4"/></svg>
+              </span>
+              <div>
+                <strong>Regionale Zutaten</strong>
+                <p>Bewusst ausgewahlt, mit Liebe zum Detail</p>
+              </div>
+            </div>
+          </div>
+          <a href="#reservierung" class="btn btn-primary" id="konzept-reserve-btn">Komm vorbei</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU SECTION -->
+  <section id="menu" class="menu-section">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-eyebrow">Speisekarte</span>
+        <h2 class="section-title">Ein Genuss fur alle Sinne</h2>
+        <div class="section-divider center"></div>
+        <p class="section-subtitle">Hausgemacht. Saisonal. Mit Liebe zubereitet.</p>
+      </div>
+
+      <div class="menu-tabs" role="tablist">
+        <button class="menu-tab active" data-tab="coffee" role="tab" aria-selected="true" id="tab-coffee">Kaffee</button>
+        <button class="menu-tab" data-tab="breakfast" role="tab" aria-selected="false" id="tab-breakfast">Fruhstuck</button>
+        <button class="menu-tab" data-tab="sweets" role="tab" aria-selected="false" id="tab-sweets">Suses</button>
+      </div>
+
+      <!-- Coffee Tab -->
+      <div class="menu-panel active" id="panel-coffee" role="tabpanel" aria-labelledby="tab-coffee">
+        <div class="menu-grid">
+          <div class="menu-card-featured">
+            <div class="menu-card-img">
+              <img src="images/menu_coffee.png" alt="Handgefertigter Cappuccino mit Latte-Art" loading="lazy" />
+              <div class="menu-card-img-overlay">
+                <span class="menu-badge">Bestseller</span>
+              </div>
+            </div>
+            <div class="menu-card-content">
+              <h3>Unsere Kaffeespezialitaten</h3>
+              <p>Jede Tasse ist ein kleines Kunstwerk, gebrüht mit Single-Origin-Bohnen aus nachhaltigem Anbau.</p>
+            </div>
+          </div>
+          <div class="menu-items-list">
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Cappuccino</span>
+                <span class="menu-item-desc">Espresso, aufgeschaumte Vollmilch, samtige Crema</span>
+              </div>
+              <span class="menu-item-price">3,80 &euro;</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Flat White</span>
+                <span class="menu-item-desc">Doppio Espresso mit seidig gestrichener Milch</span>
+              </div>
+              <span class="menu-item-price">4,20 &euro;</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Cafe Creme</span>
+                <span class="menu-item-desc">Filterkaffee nach Schweizer Art, sanft und vollmundig</span>
+              </div>
+              <span class="menu-item-price">3,20 &euro;</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Matcha Latte</span>
+                <span class="menu-item-desc">Zeremonieller Matcha, cremige Hafermilch, optional gesust</span>
+              </div>
+              <span class="menu-item-price">4,80 &euro;</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Chai Latte</span>
+                <span class="menu-item-desc">Hausgemachte Gewurzmischung, aufgeschaumte Milch</span>
+              </div>
+              <span class="menu-item-price">4,50 &euro;</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Eiskaffee Endless</span>
+                <span class="menu-item-desc">Cold Brew, Vanilleeis, Sahne, unser Sommerhit</span>
+              </div>
+              <span class="menu-item-price">5,90 &euro;</span>
+            </div>
+            <div class="menu-item highlight">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Tee-Auswahl</span>
+                <span class="menu-item-desc">Hochwertiger Loseblatt-Tee, frag nach unserer Tageskarte</span>
+              </div>
+              <span class="menu-item-price">ab 3,50 &euro;</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Breakfast Tab -->
+      <div class="menu-panel" id="panel-breakfast" role="tabpanel" aria-labelledby="tab-breakfast">
+        <div class="menu-grid">
+          <div class="menu-card-featured">
+            <div class="menu-card-img">
+              <img src="images/menu_breakfast.png" alt="Uppiges Fruhstucksteller bei Endless-Books" loading="lazy" />
+              <div class="menu-card-img-overlay">
+                <span class="menu-badge">Taglich frisch</span>
+              </div>
+            </div>
+            <div class="menu-card-content">
+              <h3>Unser Fruhstuck</h3>
+              <p>Serviert von 8 bis 14 Uhr. Alle Zutaten kommen von regionalen Lieferanten, das Brot backt unser Backer um die Ecke.</p>
+            </div>
+          </div>
+          <div class="menu-items-list">
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Endless Classic</span>
+                <span class="menu-item-desc">Sauerteigbrot, Butter, zwei Aufstriche, Kase, zwei Eier nach Wahl</span>
+              </div>
+              <span class="menu-item-price">11,90 &euro;</span>
+            </div>
+            <div class="menu-item highlight">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Buchstaben-Brunch</span>
+                <span class="menu-item-desc">Uppige Brunchplate fur zwei, Kase, Wurst, Avocado, Ei, Lachs, Fruchte</span>
+              </div>
+              <span class="menu-item-price">24,50 &euro;</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Avocado Toast</span>
+                <span class="menu-item-desc">Gerostetes Vollkornbrot, Avocadocreme, pochiertes Ei, Chiliflocken</span>
+              </div>
+              <span class="menu-item-price">12,50 &euro;</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Ruhrei Platte</span>
+                <span class="menu-item-desc">Cremiges Ruhrei, gebratener Speck, Schnittlauch, Sauerteig</span>
+              </div>
+              <span class="menu-item-price">10,90 &euro;</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Granola Bowl</span>
+                <span class="menu-item-desc">Hausgemachtes Granola, Joghurt, Saisonfruchte, Honig</span>
+              </div>
+              <span class="menu-item-price">9,50 &euro;</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Veganes Fruhstuck</span>
+                <span class="menu-item-desc">Hummus, Gemuse, Tofu-Scramble, Sauerteig, Obst</span>
+              </div>
+              <span class="menu-item-price">13,90 &euro;</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sweets Tab -->
+      <div class="menu-panel" id="panel-sweets" role="tabpanel" aria-labelledby="tab-sweets">
+        <div class="menu-grid">
+          <div class="menu-card-featured">
+            <div class="menu-card-img">
+              <img src="images/menu_sweets.png" alt="Hausgemachte Kuchen und Geback" loading="lazy" />
+              <div class="menu-card-img-overlay">
+                <span class="menu-badge">Hausgemacht</span>
+              </div>
+            </div>
+            <div class="menu-card-content">
+              <h3>Suse Versuchungen</h3>
+              <p>Taglich frisch gebacken. Weil ein gutes Buch erst mit einem Stuck Kuchen wirklich unvergesslich wird.</p>
+            </div>
+          </div>
+          <div class="menu-items-list">
+            <div class="menu-item highlight">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Tagesstuck (Torte oder Kuchen)</span>
+                <span class="menu-item-desc">Frag uns, wir uberraschen dich taglich mit etwas Neuem</span>
+              </div>
+              <span class="menu-item-price">ab 4,50 &euro;</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Zimtschnecke</span>
+                <span class="menu-item-desc">Fluffig gebacken, mit Frischkaseglasur und echtem Zimt</span>
+              </div>
+              <span class="menu-item-price">3,80 &euro;</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Croissant au Beurre</span>
+                <span class="menu-item-desc">Butterreiches Croissant, pur oder mit Aufstrich</span>
+              </div>
+              <span class="menu-item-price">2,90 &euro;</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Beeren-Tarte</span>
+                <span class="menu-item-desc">Frischer Murbeteig, Creme patissiere, saisonale Beeren</span>
+              </div>
+              <span class="menu-item-price">5,20 &euro;</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Brownie</span>
+                <span class="menu-item-desc">Feucht, schokoladig, mit Fleur de Sel, suchtig machend</span>
+              </div>
+              <span class="menu-item-price">3,50 &euro;</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Pancakes</span>
+                <span class="menu-item-desc">Fluffige American Pancakes mit Ahornsirup und frischen Fruchten</span>
+              </div>
+              <span class="menu-item-price">9,90 &euro;</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO SECTION -->
+  <section id="video" class="video-section">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-eyebrow">Im Fernsehen</span>
+        <h2 class="section-title">Endless-Books <em>im TV</em></h2>
+        <div class="section-divider center"></div>
+        <p class="section-subtitle">TV Ingolstadt hat uns besucht. Schau rein und lass dich von unserer Geschichte verzaubern.</p>
+      </div>
+      <div class="video-wrapper reveal" id="video-wrapper">
+        <video
+          id="cafe-video"
+          controls
+          preload="metadata"
+          poster="images/endless-books-cafe.jpg"
+          playsinline
+        >
+          <source src="https://tvingolstadt.s3-cdn.app.welocal.cloud/media/82705/videos/82705.mp4" type="video/mp4" />
+          Dein Browser unterstutzt kein HTML5-Video.
+        </video>
+        <div class="video-caption">
+          <span class="video-source-tag">TV Ingolstadt, 2023</span>
+          <p>Kaffee und Buch, ein Besuch bei Endless-Books Cafe in der Schrannenstrasse</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PHOTO GALLERY -->
+  <section id="galerie" class="galerie-section">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-eyebrow">Eindrucke</span>
+        <h2 class="section-title">Ein Blick <em>hinter die Kulissen</em></h2>
+        <div class="section-divider center"></div>
+        <p class="section-subtitle">Tauche ein in die Atmosphare unseres Cafes. Bucher, Kaffee und eine einzigartige Welt.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item gallery-large reveal" id="gallery-1">
+          <img src="images/2024-03-11.jpg" alt="Das Innere von Endless-Books mit Wellenbucherregalen und bunter Beleuchtung" loading="lazy" />
+          <div class="gallery-overlay"><span>Unser Raum</span></div>
+        </div>
+        <div class="gallery-item reveal" id="gallery-2">
+          <img src="images/2024-01-28.jpg" alt="Endless-Books Buchertausch-Cafe Eingangsschild" loading="lazy" />
+          <div class="gallery-overlay"><span>Willkommen</span></div>
+        </div>
+        <div class="gallery-item reveal" id="gallery-3">
+          <img src="images/2024-03-11 (1).jpg" alt="Gruner Leseraum mit vollgepackten Bucherregalen" loading="lazy" />
+          <div class="gallery-overlay"><span>Leseecke</span></div>
+        </div>
+        <div class="gallery-item reveal" id="gallery-4">
+          <img src="images/64b21fac73b65.jpg" alt="Aussenansicht Endless-Books Cafe, Schrannenstrasse 20, Ingolstadt" loading="lazy" />
+          <div class="gallery-overlay"><span>Unser Eingang</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BUCHER AND EVENTS SECTION -->
+  <section id="buecher" class="buecher-section">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-eyebrow">Bucher und Events</span>
+        <h2 class="section-title">Neue <em>Welten</em> entdecken</h2>
+        <div class="section-divider center"></div>
+        <p class="section-subtitle">Handverlesene Empfehlungen und lebendige Veranstaltungen. Bei uns passiert immer etwas.</p>
+      </div>
+
+      <div class="buecher-grid">
+        <!-- Book Recommendations -->
+        <div class="buecher-recommendations">
+          <h3 class="buecher-subheading">Unsere Empfehlungen</h3>
+          <div class="book-cards">
+            <div class="book-card" id="book-card-1">
+              <div class="book-spine"></div>
+              <div class="book-info">
+                <span class="book-genre">Roman</span>
+                <p class="book-title">Aktueller Lieblingsroman des Teams</p>
+                <p class="book-blurb">Eine Geschichte, die sich liest wie ein langer, warmer Sonntagnachmittag.</p>
+                <span class="book-tag">Perfekt zum Cappuccino</span>
+              </div>
+            </div>
+            <div class="book-card" id="book-card-2">
+              <div class="book-spine spine-2"></div>
+              <div class="book-info">
+                <span class="book-genre">Sachbuch</span>
+                <p class="book-title">Inspirierendes Sachbuch des Monats</p>
+                <p class="book-blurb">Lehrreich, uberraschend und wunderbar leicht zu lesen.</p>
+                <span class="book-tag">Zum ruhigen Tee geniessen</span>
+              </div>
+            </div>
+            <div class="book-card" id="book-card-3">
+              <div class="book-spine spine-3"></div>
+              <div class="book-info">
+                <span class="book-genre">Kinder und Jugend</span>
+                <p class="book-title">Magisches Kinderbuch der Saison</p>
+                <p class="book-blurb">Fur kleine Leser und alle, die das Staunen nicht verlernt haben.</p>
+                <span class="book-tag">Zum Sonntags-Brunch</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Events -->
+        <div class="events-column">
+          <h3 class="buecher-subheading">Kommende Events</h3>
+          <div class="events-list">
+            <div class="event-card" id="event-card-1">
+              <div class="event-date">
+                <span class="event-day">14</span>
+                <span class="event-month">Jun</span>
+              </div>
+              <div class="event-info">
+                <span class="event-type">Lesung</span>
+                <p class="event-title">Autorenlesung mit lokaler Autorin</p>
+                <p class="event-desc">Ein Abend mit Worten, Wein und Gesprachen. Eintritt frei.</p>
+              </div>
+            </div>
+            <div class="event-card" id="event-card-2">
+              <div class="event-date">
+                <span class="event-day">21</span>
+                <span class="event-month">Jun</span>
+              </div>
+              <div class="event-info">
+                <span class="event-type">Buchclub</span>
+                <p class="event-title">Endless-Books Lesekreis, Sommerausgabe</p>
+                <p class="event-desc">Gemeinsam lesen, diskutieren, geniessen. Anmeldung per E-Mail.</p>
+              </div>
+            </div>
+            <div class="event-card" id="event-card-3">
+              <div class="event-date">
+                <span class="event-day">05</span>
+                <span class="event-month">Jul</span>
+              </div>
+              <div class="event-info">
+                <span class="event-type">Workshop</span>
+                <p class="event-title">Kreatives Schreiben, Morgenworkshop</p>
+                <p class="event-desc">Schreib beim Fruhstuck. Bring dein Notizbuch mit.</p>
+              </div>
+            </div>
+          </div>
+          <a href="mailto:hallo@endless-books-cafe.de" class="btn btn-outline" id="events-more-btn">Alle Events anfragen</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-eyebrow">Was unsere Gaste sagen</span>
+        <h2 class="section-title">Stimmen aus <em>Ingolstadt</em></h2>
+        <div class="section-divider center"></div>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card" id="testimonial-1">
+          <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testimonial-text">Mein absoluter Lieblingsort in Ingolstadt. Der Buchstaben-Brunch am Wochenende ist ein Erlebnis fur sich, und der Flat White ist schlicht perfekt.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">L</div>
+            <div>
+              <strong>Lena K.</strong>
+              <span>Google Bewertung</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card" id="testimonial-2">
+          <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testimonial-text">Endlich ein Ort, an dem man einfach sein kann. Mit einem guten Buch, einem Chai Latte und dem besten Zimtschnecken-Duft der Stadt.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">M</div>
+            <div>
+              <strong>Markus B.</strong>
+              <span>Google Bewertung</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card" id="testimonial-3">
+          <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testimonial-text">Das Team ist herzlich, die Atmosphare einzigartig und die Buchempfehlungen immer ein Treffer. Ohne Endless-Books ware Ingolstadt armer.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">S</div>
+            <div>
+              <strong>Sophie M.</strong>
+              <span>Google Bewertung</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVATION SECTION -->
+  <section id="reservierung" class="reservierung-section">
+    <div class="reservierung-overlay"></div>
+    <div class="container">
+      <div class="reservierung-content">
+        <span class="section-eyebrow light">Tisch reservieren</span>
+        <h2 class="section-title light">Reserviere deinen<br /><em>Lieblingsplatz</em></h2>
+        <p class="reservierung-subtitle">Ob fur einen gemutlichen Sonntagsbrunch, eine Geburtstagsrunde oder einfach einen stillen Morgen mit Kaffee und Buch. Wir freuen uns auf dich.</p>
+
+        <!-- BOOKING FORM -->
+        <!-- HOW TO ACTIVATE: Go to formspree.io, sign up for free, create a form,
+             and replace "YOUR_FORM_ID" in the action URL below with your actual form ID. -->
+        <form
+          id="booking-form"
+          class="booking-form"
+          action="https://formspree.io/f/YOUR_FORM_ID"
+          method="POST"
+        >
+          <div class="form-row">
+            <div class="form-group">
+              <label for="booking-name">Name</label>
+              <input type="text" id="booking-name" name="name" placeholder="Dein vollstandiger Name" required />
+            </div>
+            <div class="form-group">
+              <label for="booking-email">E-Mail</label>
+              <input type="email" id="booking-email" name="email" placeholder="deine@email.de" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="booking-phone">Telefon (optional)</label>
+              <input type="tel" id="booking-phone" name="phone" placeholder="+49 841 ..." />
+            </div>
+            <div class="form-group">
+              <label for="booking-guests">Anzahl Personen</label>
+              <select id="booking-guests" name="guests" required>
+                <option value="" disabled selected>Bitte wahlen</option>
+                <option value="1">1 Person</option>
+                <option value="2">2 Personen</option>
+                <option value="3">3 Personen</option>
+                <option value="4">4 Personen</option>
+                <option value="5">5 Personen</option>
+                <option value="6">6 Personen</option>
+                <option value="7+">7 oder mehr</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="booking-date">Datum</label>
+              <input type="date" id="booking-date" name="date" required />
+            </div>
+            <div class="form-group">
+              <label for="booking-time">Uhrzeit</label>
+              <select id="booking-time" name="time" required>
+                <option value="" disabled selected>Bitte wahlen</option>
+                <option value="08:00">08:00 Uhr</option>
+                <option value="08:30">08:30 Uhr</option>
+                <option value="09:00">09:00 Uhr</option>
+                <option value="09:30">09:30 Uhr</option>
+                <option value="10:00">10:00 Uhr</option>
+                <option value="10:30">10:30 Uhr</option>
+                <option value="11:00">11:00 Uhr</option>
+                <option value="11:30">11:30 Uhr</option>
+                <option value="12:00">12:00 Uhr</option>
+                <option value="12:30">12:30 Uhr</option>
+                <option value="13:00">13:00 Uhr</option>
+                <option value="13:30">13:30 Uhr</option>
+                <option value="14:00">14:00 Uhr</option>
+                <option value="14:30">14:30 Uhr</option>
+                <option value="15:00">15:00 Uhr</option>
+                <option value="15:30">15:30 Uhr</option>
+                <option value="16:00">16:00 Uhr</option>
+                <option value="16:30">16:30 Uhr</option>
+                <option value="17:00">17:00 Uhr</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group form-group-full">
+            <label for="booking-message">Anmerkungen (optional)</label>
+            <textarea id="booking-message" name="message" rows="3" placeholder="Besondere Wunsche, Allergien, Anlass..."></textarea>
+          </div>
+          <input type="hidden" name="_subject" value="Neue Tischreservierung - Endless-Books Cafe" />
+          <input type="hidden" name="_next" value="#reservierung" />
+          <div class="form-submit">
+            <button type="submit" class="btn btn-cream" id="booking-submit-btn">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              Reservierung senden
+            </button>
+            <a href="tel:+498411234567" class="btn btn-cream-outline" id="reserve-phone-btn">
+              Oder direkt anrufen
+            </a>
+          </div>
+          <div class="form-success" id="form-success">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <p>Vielen Dank! Wir haben deine Reservierungsanfrage erhalten und melden uns schnellstmoglich.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCATION / CONTACT SECTION -->
+  <section id="kontakt" class="kontakt-section">
+    <div class="container">
+      <div class="kontakt-grid">
+        <div class="kontakt-info">
+          <span class="section-eyebrow">Anfahrt und Kontakt</span>
+          <h2 class="section-title">Du findest uns<br /><em>mitten in Ingolstadt</em></h2>
+          <div class="section-divider"></div>
+          <div class="kontakt-details">
+            <div class="kontakt-item">
+              <span class="kontakt-icon-svg">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <div>
+                <strong>Adresse</strong>
+                <p>Schrannenstrasse 20<br />85049 Ingolstadt</p>
+              </div>
+            </div>
+            <div class="kontakt-item">
+              <span class="kontakt-icon-svg">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </span>
+              <div>
+                <strong>Offnungszeiten</strong>
+                <p>
+                  Montag bis Freitag: 8:00 bis 18:00 Uhr<br />
+                  Samstag: 9:00 bis 17:00 Uhr<br />
+                  Sonntag: 9:00 bis 16:00 Uhr
+                </p>
+              </div>
+            </div>
+            <div class="kontakt-item">
+              <span class="kontakt-icon-svg">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </span>
+              <div>
+                <strong>Telefon</strong>
+                <p><a href="tel:+498411234567">0841 123 45 67</a></p>
+              </div>
+            </div>
+            <div class="kontakt-item">
+              <span class="kontakt-icon-svg">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </span>
+              <div>
+                <strong>E-Mail</strong>
+                <p><a href="mailto:hallo@endless-books-cafe.de">hallo@endless-books-cafe.de</a></p>
+              </div>
+            </div>
+            <div class="kontakt-item">
+              <span class="kontakt-icon-svg">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+              </span>
+              <div>
+                <strong>Instagram</strong>
+                <p><a href="https://www.instagram.com/endless_books_ingolstadt" target="_blank" rel="noopener noreferrer">@endless_books_ingolstadt</a></p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="kontakt-map">
+          <div class="map-wrapper">
+            <iframe
+              title="Endless-Books Cafe Standort - Schrannenstrasse 20, Ingolstadt"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2603.4560928937186!2d11.4237!3d48.7633!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x479f019e67e56789%3A0xabcdef!2sSchrannenstra%C3%9Fe%2020%2C%2085049%20Ingolstadt!5e0!3m2!1sde!2sde!4v1700000000000!5m2!1sde!2sde"
+              width="100%"
+              height="100%"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#hero" class="footer-logo">
+              <img src="images/avatar.jpg" alt="Endless-Books Logo" class="footer-logo-img" />
+              <span class="logo-text">Endless<span class="logo-accent">-Books</span></span>
+            </a>
+            <p class="footer-tagline">Cafe und Fruhstuck, Ingolstadt</p>
+            <p class="footer-cta-text">
+              Komm einfach vorbei, schnapp dir einen Platz, bestell dir etwas Gutes und lass dich von der nachsten Geschichte verzaubern. Wir konnen es kaum erwarten, dich bei uns zu begrussen.
+            </p>
+            <div class="footer-socials">
+              <a href="https://www.instagram.com/endless_books_ingolstadt" target="_blank" rel="noopener noreferrer" class="social-link" id="footer-instagram-link" aria-label="Instagram @endless_books_ingolstadt">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                @endless_books_ingolstadt
+              </a>
+            </div>
+          </div>
+          <div class="footer-nav">
+            <h4>Navigation</h4>
+            <ul>
+              <li><a href="#konzept">Unser Konzept</a></li>
+              <li><a href="#menu">Speisekarte</a></li>
+              <li><a href="#galerie">Galerie</a></li>
+              <li><a href="#buecher">Bucher und Events</a></li>
+              <li><a href="#kontakt">Anfahrt und Kontakt</a></li>
+              <li><a href="#reservierung">Tisch reservieren</a></li>
+            </ul>
+          </div>
+          <div class="footer-address">
+            <h4>Besuche uns</h4>
+            <address>
+              Endless-Books Cafe und Fruhstuck<br />
+              Schrannenstrasse 20<br />
+              85049 Ingolstadt<br />
+              Deutschland
+            </address>
+            <div class="footer-hours">
+              <p><strong>Mo bis Fr:</strong> 8:00 bis 18:00 Uhr</p>
+              <p><strong>Sa:</strong> 9:00 bis 17:00 Uhr</p>
+              <p><strong>So:</strong> 9:00 bis 16:00 Uhr</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2025 Endless-Books Cafe und Fruhstuck · Schrannenstrasse 20, 85049 Ingolstadt</p>
+        <div class="footer-legal">
+          <a href="#impressum">Impressum</a>
+          <a href="#datenschutz">Datenschutz</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="back-to-top" aria-label="Zuruck nach oben">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+
+  <script src="main.js"></script>
+</body>
+</html>
